@@ -1,0 +1,16 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/charry9365/mcp-client-metadata@main/client2.json",
+  "client_name": "MCP Desktop Client",
+  "client_uri": "https://example.org/",
+  "redirect_uris": [
+    "http://127.0.0.1:48213/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
